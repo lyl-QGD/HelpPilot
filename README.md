@@ -293,3 +293,8 @@ python -c "import runpy; runpy.run_path('tests/check_retrieval_live.py',run_name
 右侧为本批次统计、最新执行结果和Excel导出；窄屏时辅助面板下移。
 技术详情默认折叠。新建对话不重置测试批次，浏览器刷新仍按原规则开启新批次。
 自定义样式位于 `assets/workbench.css`，主题位于 `.streamlit/config.toml`。
+
+
+
+
+[🚀 在线使用 HelpPilot](https://lyl-qgd-helppilot-app-yqyhub.streamlit.app)
