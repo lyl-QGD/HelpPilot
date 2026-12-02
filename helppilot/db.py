@@ -58,8 +58,8 @@ class Connection:
         return self.raw.execute(self._sql(sql), params)
 
     def executemany(self, sql: str, seq):
-        return self.raw.executemany(self._sql(sql), seq)
-
+        return self.raw.cursor().executemany(self._sql(sql), seq)
+        
     def executescript(self, script: str):
         if self.postgres:
             for statement in script.split(";"):
